@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- Strings shown by macOS in privacy prompts. Merged into the generated Info.plist by Tauri. -->
+  <key>NSDesktopFolderUsageDescription</key>
+  <string>Kleener measures files on your Desktop to show how your storage is used. Nothing is removed without your confirmation.</string>
+  <key>NSDocumentsFolderUsageDescription</key>
+  <string>Kleener measures files in Documents to show how your storage is used. Nothing is removed without your confirmation.</string>
+  <key>NSDownloadsFolderUsageDescription</key>
+  <string>Kleener looks for old installers and large downloads you may no longer need. Nothing is removed without your confirmation.</string>
+  <key>NSRemovableVolumesUsageDescription</key>
+  <string>Kleener can analyze storage on removable drives you choose to scan.</string>
+  <key>NSNetworkVolumesUsageDescription</key>
+  <string>Kleener can analyze storage on network volumes you choose to scan.</string>
+  <key>NSAppleEventsUsageDescription</key>
+  <string>Kleener asks Finder to empty the Trash, and to move items to the Trash that Kleener can’t move itself.</string>
+</dict>
+</plist>
