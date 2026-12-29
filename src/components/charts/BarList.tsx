@@ -60,7 +60,8 @@ export function BarList({ rows, caption, format = formatBytes, max, selected, on
           </span>
         </div>
       )}
-      <ul className="grid gap-0.5">
+      {/* One column that may be narrower than the rows' content, so long labels truncate instead of widening the list. */}
+      <ul className="grid grid-cols-1 gap-0.5">
         {rows.map((row, i) => {
           const on = filtering && selected!.has(row.key);
           const muted = filtering && !on;

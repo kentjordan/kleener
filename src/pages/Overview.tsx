@@ -312,7 +312,7 @@ function FreeSpaceCard() {
           <ChartLine size={22} className="text-fg-3 animate-float" />
           {last ? (
             <span>
-              {formatBytes(last.value)} available now. Kleener notes free space each hour it’s open, so the trend appears after the next reading.
+              {formatBytes(disk?.startup.availableBytes ?? last.value)} available now. Kleener notes free space each hour it’s open, so the trend appears after the next reading.
             </span>
           ) : (
             <span>Kleener notes free space each hour it’s open. The trend appears after a few readings.</span>

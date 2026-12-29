@@ -1,8 +1,9 @@
 [package]
 name = "kleener"
-version = "0.1.0"
+version = "0.1.1"
 description = "Kleener — a fast, safety-first storage cleaner for macOS"
-authors = ["you"]
+authors = ["Kent Jordan"]
+license = "MIT"
 edition = "2024"
 rust-version = "1.85"
 

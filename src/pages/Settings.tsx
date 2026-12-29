@@ -1,6 +1,7 @@
 import { ask, open as openDialog } from "@tauri-apps/plugin-dialog";
 import { CircleCheck, FolderPlus, Monitor, Moon, ScanSearch, ShieldCheck, Sun, Trash, X } from "lucide-react";
 import { useMemo, useState, type ReactNode } from "react";
+import appIcon from "../../src-tauri/icons/icon.svg";
 import { ColumnChart } from "../components/charts/ColumnChart";
 import { FullDiskAccessHelp, PageHeader } from "../components/common";
 import { AnimatedBytes } from "../components/ui/AnimatedNumber";
@@ -372,10 +373,11 @@ function AboutSection() {
   const [cleared, setCleared] = useState(false);
   return (
     <Section title="About">
-      <div className="flex items-center gap-4 px-4 py-3">
+      <div className="flex items-center gap-3 px-4 py-3">
+        <img src={appIcon} alt="" width={44} height={44} draggable={false} className="-my-1 shrink-0" />
         <div className="min-w-0 flex-1 text-[12.5px]">
           <div>Kleener {system?.appVersion}</div>
-          <div className="text-fg-3">macOS {system?.osVersion}</div>
+          <div className="text-fg-3">Free and open source under the MIT License · macOS {system?.osVersion}</div>
         </div>
       </div>
       <div className="flex items-center gap-4 px-4 py-3">
